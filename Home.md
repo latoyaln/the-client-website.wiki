@@ -1,7 +1,7 @@
 Welkom bij de Wiki van the client website.
 
 
-De opdracht:
+### De opdracht:
 
 Ontwerp en ontwikkel een online platform waar buurtinitiatieven uit Oud-West een verzameld en bekeken kunnen worden. Het idee is dat het platform een soort marktplaats-achtige site moeten zijn waar vraag en aanbod bij elkaar komen, met ruimte voor uitbreiding van vraag en aanbod. Deze opdracht bestaat aan 2 user stories: 
 
