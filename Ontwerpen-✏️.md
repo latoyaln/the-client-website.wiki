@@ -1,12 +1,12 @@
-# Schets
+## Schets
 
 
-# Breakdown Schets
-
-
-
-# Visuele Hierachie 
+## Breakdown Schets
 
 
 
-# Responsive Schets
+## Visuele Hierachie 
+
+
+
+## Responsive Schets
