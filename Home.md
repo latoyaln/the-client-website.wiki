@@ -1,5 +1,13 @@
 Welkom bij de Wiki van the client website.
 
+## Navigeer: 
+
+*  [Analyseren 🧐](https://github.com/latoyaln/the-client-website/wiki/Analyseren-🧐)
+*  [Bouwen 🔧](https://github.com/latoyaln/the-client-website/wiki/Bouwen-🔧)
+*  [Integreren 📤](https://github.com/latoyaln/the-client-website/wiki/Integreren-📤)
+*  [Ontwerpen ✏️](https://github.com/latoyaln/the-client-website/wiki/Ontwerpen-✏️)
+*  [Testen 🔬](https://github.com/latoyaln/the-client-website/wiki/Testen-🔬)
+
 
 ### De opdracht:
 
