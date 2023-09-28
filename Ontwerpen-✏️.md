@@ -17,8 +17,14 @@ Mijn tweede breakdown schets.
 
 ![Breakdownschets 2 pdf](https://github.com/latoyaln/the-client-website/assets/76912011/d54745e0-3b8c-401d-b75f-6ca7e50d7ab6)
 
-## Visuele Hierachie 
+## Wireframes
 
+![wireframedehallen.pdf](https://github.com/latoyaln/the-client-website/files/12753618/wireframedehallen.pdf)
+
+
+## Wire flows
+
+![ wireflows_dehallen.pdf](https://github.com/latoyaln/the-client-website/files/12753598/wireflows_dehallen.pdf)
 
 
 ## Responsive Schets
