@@ -1,6 +1,7 @@
 ## Debriefing
 
-Op basis van 
+Zoals bij [De opdracht](https://github.com/latoyaln/the-client-website/wiki#de-opdracht) vermeld ga ik aan de slag met de user story #1. Om erachter te komen wat hier precies mee bedoelt wordt heb ik samen met een paar andere wat vragen gesteld aan Myrna de Wit onze contact persoon. Hieruit hebben wij een debriefing opgesteld met alle vragen beantwoord. Hierdoor heb ik een concreet beeld kunnen maken met de oplossing voor user story #1.
+
 ![Debriefing de Hallen.pdf](https://github.com/latoyaln/the-client-website/files/12823227/Debriefing.de.Hallen.pdf)
 
 
