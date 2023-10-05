@@ -10,11 +10,15 @@ Naast de schetsen heb ik ook Extra’s gemaakt. De extra’s zijn overige taken 
 ## Breakdown Schets
 
 Mijn eerste breakdown schets.
+
 ![Breakdown Schets 1.pdf](https://github.com/latoyaln/the-client-website/files/12732232/Breakdown.Schets.1.pdf)
 
 Mijn tweede breakdown schets.
 
 ![Breakdownschets 2 pdf](https://github.com/latoyaln/the-client-website/assets/76912011/d54745e0-3b8c-401d-b75f-6ca7e50d7ab6)
+
+
+Uiteindelijk heb ik mijn eerste breakdown schets overgenomen en opgebroken in stappen die je onderneemt op de website. Deze heb ik opgenomen in een wire flow, hierbij heb ik eerst naar verschillende opties gekeken en uiteindelijk mijn definitieve uitgewerkt in figma.
 
 ## Wireframes
 
