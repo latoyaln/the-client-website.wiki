@@ -1,10 +1,11 @@
 ## Debriefing
 
 Zoals bij [De opdracht](https://github.com/latoyaln/the-client-website/wiki#de-opdracht) vermeld ga ik aan de slag met de user story #1. Om erachter te komen wat hier precies mee bedoelt wordt heb ik samen met een paar andere wat vragen gesteld aan Myrna de Wit onze contact persoon. Hieruit hebben wij een debriefing opgesteld met alle vragen beantwoord. Hierdoor heb ik een concreet beeld kunnen maken met de oplossing voor user story #1.
-![Debriefing de Hallen #p1.pdf](https://github.com/latoyaln/the-client-website/files/12823348/Debriefing.de.Hallen.p1.pdf)
-![Debriefing de Hallen #p2.pdf](https://github.com/latoyaln/the-client-website/files/12823350/Debriefing.de.Hallen.p2.pdf)
-![Debriefing de Hallen #p3.pdf](https://github.com/latoyaln/the-client-website/files/12823351/Debriefing.de.Hallen.p3.pdf)
-![Debriefing de Hallen #p4.pdf](https://github.com/latoyaln/the-client-website/files/12823352/Debriefing.de.Hallen.p4.pdf)
+
+![DebriefingdeHallenp1.pdf](https://github.com/latoyaln/the-client-website/files/12823364/DebriefingdeHallenp1.pdf)
+![DebriefingdeHallenp2.pdf](https://github.com/latoyaln/the-client-website/files/12823365/DebriefingdeHallenp2.pdf)
+![DebriefingdeHallenp3.pdf](https://github.com/latoyaln/the-client-website/files/12823366/DebriefingdeHallenp3.pdf)
+![DebriefingdeHallenp4.pdf](https://github.com/latoyaln/the-client-website/files/12823367/DebriefingdeHallenp4.pdf)
 
 
 ## Layout
