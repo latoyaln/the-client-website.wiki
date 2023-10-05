@@ -7,7 +7,6 @@ Naast de schetsen heb ik ook Extra’s gemaakt. De extra’s zijn overige taken 
 ![Extra’s .pdf](https://github.com/latoyaln/the-client-website/files/12732255/Extra.s.pdf)
 
 
-
 ## Breakdown Schets
 
 Mijn eerste breakdown schets.
@@ -18,6 +17,9 @@ Mijn tweede breakdown schets.
 ![Breakdownschets 2 pdf](https://github.com/latoyaln/the-client-website/assets/76912011/d54745e0-3b8c-401d-b75f-6ca7e50d7ab6)
 
 ## Wireframes
+
+![De Hallen Wireflows Frames.pdf](https://github.com/latoyaln/the-client-website/files/12823119/De.Hallen.Wireflows.Frames.pdf)
+
 
 ![wireframedehallen.pdf](https://github.com/latoyaln/the-client-website/files/12753618/wireframedehallen.pdf)
 
@@ -36,3 +38,4 @@ Mijn responsive design die aansluit op de eerste schets:
 Mijn responsive design die aansluit op de tweede schets:
  
 ![Responsivedesign 2 pdf](https://github.com/latoyaln/the-client-website/assets/76912011/58ec0e5c-67ca-4a07-9c6f-e9970ed001e6)
+
