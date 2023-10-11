@@ -1,7 +1,9 @@
 ## Tasks
 
 Nav bar realiseren
+
 Sidebar
+
 Card Sections
 
 ## Tools
@@ -38,3 +40,22 @@ Ook zorg ik ervoor dat de sidebar links wordt weergeven:
 
 ![sidebarresult](https://github.com/latoyaln/the-client-website/assets/76912011/70367447-2a23-464e-a873-884e3f836af5)
 
+### Card Section
+
+Ik heb ervoor gezorgd dat de initiatieven in een overzicht komen door cards te gebruiken.
+Deze heb ik in een section en div geplaatst
+
+`  <section class="initiatieven-cards">
+
+    <div class="cultuur card">
+
+    </div>
+</section`
+
+
+Ik zorg ervoor dat de kaarten naast elkaar komen en wrap gebruiken wanneer dit nodig is
+
+`.initiatieven-cards{
+  display: flex;
+  flex-wrap: wrap; 
+}`
