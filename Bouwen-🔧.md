@@ -1,4 +1,4 @@
-## Tasks
+``## Tasks
 
 Nav bar realiseren
 
@@ -43,14 +43,16 @@ Ook zorg ik ervoor dat de sidebar links wordt weergeven:
 ### Card Section
 
 Ik heb ervoor gezorgd dat de initiatieven in een overzicht komen door cards te gebruiken.
+
+`<section class="initiatieven-cards"> </section`
 Deze heb ik in een section en div geplaatst
 
-`<section class="initiatieven-cards">
+`
 
     <div class="cultuur card">
 
     </div>
-</section` 
+` 
 
 Ik zorg ervoor dat de kaarten naast elkaar komen en wrap gebruiken wanneer dit nodig is
 
