@@ -45,14 +45,11 @@ Ook zorg ik ervoor dat de sidebar links wordt weergeven:
 Ik heb ervoor gezorgd dat de initiatieven in een overzicht komen door cards te gebruiken.
 
 `<section class="initiatieven-cards"> </section`
+
 Deze heb ik in een section en div geplaatst
 
-`
+` <div class="cultuur card"> </div>`
 
-    <div class="cultuur card">
-
-    </div>
-` 
 
 Ik zorg ervoor dat de kaarten naast elkaar komen en wrap gebruiken wanneer dit nodig is
 
