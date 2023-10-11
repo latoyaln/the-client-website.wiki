@@ -59,3 +59,9 @@ Ik zorg ervoor dat de kaarten naast elkaar komen en wrap gebruiken wanneer dit n
   display: flex;
   flex-wrap: wrap; 
 }`
+
+Ook zorg ik ervoor dat er evenveel ruimte komt tussen de kaarten
+
+`.initiatieven-cards{
+  justify-content: space-evenly; 
+}`
