@@ -10,15 +10,18 @@ Ik heb voornamelijk gebruik gemaakt van HTML en CSS
 
 ## Code
 
+### Navbar
 De navbar heb ik gemaakt door gebruik te maken van een nav element
 
 `<nav> </nav>`
 
 Hier heb ik vervolgens een Unordered List ingezet met List items die linken naar externe sites of andere sections.
 
-### Resultaat Navbar
+#### Resultaat Navbar
 
 ![navbar result](https://github.com/latoyaln/the-client-website/assets/76912011/31f5dd39-3515-49c8-8118-7c75b1b8469a)
+
+### Sidebar
 
 De Sidebar is gemaakt door een aparte section te maken. Hier maak ik de sidebar 
 met labels:
@@ -31,7 +34,7 @@ Ook zorg ik ervoor dat de sidebar links wordt weergeven:
     float: left;
 }`
 
-### Resultaat Side bar
+#### Resultaat Side bar
 
 ![sidebarresult](https://github.com/latoyaln/the-client-website/assets/76912011/70367447-2a23-464e-a873-884e3f836af5)
 
