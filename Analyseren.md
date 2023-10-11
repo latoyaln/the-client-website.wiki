@@ -8,6 +8,12 @@ Zoals bij [De opdracht](https://github.com/latoyaln/the-client-website/wiki#de-o
 ![DebriefingdeHallenp4.pdf](https://github.com/latoyaln/the-client-website/files/12823367/DebriefingdeHallenp4.pdf)
 
 
+## Mind Map
+
+Om een goed beeld te krijgen van de opdracht heb ik een mind map gemaakt met belangrijke punten over de opdracht.
+
+![Mind Map-2](https://github.com/latoyaln/the-client-website/assets/76912011/8befa18e-3a21-47d7-a39f-db00a778052a)
+
 ## Layout
 Ik heb onderzocht wat voor layout ik ga maken voor de hallen. Ik heb hier bij gekeken naar de opdrachtgevers wens: namelijk een marktplaats achtige site met buurt initiatieven. Ik heb door middel van een opdracht tijdens de les gekeken naar verschillende buttons en hierarchy. Ik heb geoefend door middel van schetsen. Hierdoor heb ik een beter inzicht gekregen over hoe ik verschillende buttons kan toepassen op de buurt initiatief pagina.
 
