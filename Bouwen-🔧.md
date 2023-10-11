@@ -60,8 +60,16 @@ Ik zorg ervoor dat de kaarten naast elkaar komen en wrap gebruiken wanneer dit n
   flex-wrap: wrap; 
 }`
 
-Ook zorg ik ervoor dat er evenveel ruimte komt tussen de kaarten
+Ik zorg ervoor dat er evenveel ruimte komt tussen de kaarten
 
 `.initiatieven-cards{
   justify-content: space-evenly; 
 }`
+
+Ook heb ik de cards een schaduw gegeven zodat ze onderscheiden van de achtergrond
+
+`  -webkit-box-shadow: 4px 7px 16px 1px #388087; 
+  box-shadow: 4px 7px 16px 1px #388087;`
+
+#### Resultaat Cards section
+
