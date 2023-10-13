@@ -23,3 +23,13 @@ Als persoonlijke feedback gaf zij het volgende:
 
 Tevens gaf zij aan om wat persoonlijkere en uitgebreide feedback op de mail te versturen.
 
+## Pro’s
+
+Wat ik zelf goed vond gaan deze sprint is dat ik de opdracht vrij snel kon oppakken. Alhoewel het soms wat puzzelen was naar wat precies de vraag van de opdrachtgever was heb ik dit uiteindelijk goed opgelost. Ook heb ik de eerste user story afgemaakt waar ik erg blij mee ben.
+
+## Cons
+
+Aan het begin was de communicatie wat minder goed met de opdrachtgever. Ik hoop dat dit nu we elkaar ontmoet hebben beter gaat.
+
+
+
